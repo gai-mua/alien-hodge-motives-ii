@@ -47,3 +47,4 @@ ev = np.linalg.eigvalsh(B.real)
 print("split form: B signature (+,-) =", (int((ev > 0).sum()), int((ev < 0).sum())))
 print("Hodge-Riemann on Sym^2 of (1,0)+(0,1): (2,0)+(0,2) real part positive (2), (1,1) negative (1) -> (2,1)")
 print("=> Lefschetz form = -c B (c > 0); on the compact form it is negative definite.")
+# PARI/GP scripts in this directory are computations, not plots.
