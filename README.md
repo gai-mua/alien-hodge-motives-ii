@@ -21,10 +21,10 @@
 
 Grothendieck's Hodge-type standard conjecture asks for the positivity of the intersection form on algebraic classes. In
 positive characteristic it is open beyond divisors. This paper studies the conjecture on the cycles that the basic locus
-of a Shimura variety supplies in characteristic \(p\), and turns positivity into a property of automorphic data.
+of a Shimura variety supplies in characteristic $p$, and turns positivity into a property of automorphic data.
 
 For compact quaternionic Shimura varieties at an inert prime, and for the unitary Shimura varieties
-\(\mathrm{Sh}_{1,n-1}\), the intersection matrix of the basic-locus cycles on every generic automorphic part is a Gram
+$\mathrm{Sh}_{1,n-1}$, the intersection matrix of the basic-locus cycles on every generic automorphic part is a Gram
 matrix: of twisted singlet vectors of a periodic spin chain in the quaternionic case, of Lagrange coefficient vectors
 twisted by the duality involution of the Satake parameters in the unitary case. Positivity is therefore equivalent to
 temperedness. In the unitary case the number of negative directions is exactly the number of pairs of Satake parameters
@@ -32,10 +32,10 @@ off the unit circle. With the Ramanujan conjecture, known in these cases, this p
 parts in every dimension, on Tate classes that do not lift to characteristic zero, and on a family of non-abelian
 Kuga–Sato motives.
 
-For one explicit fourfold over the real cyclotomic field of conductor \(16\), the Brandt module is computed and the
-reductions at \(3\) and \(5\) are shown to satisfy the Tate conjecture and all the standard conjectures. The results are
+For one explicit fourfold over the real cyclotomic field of conductor $16$, the Brandt module is computed and the
+reductions at $3$ and $5$ are shown to satisfy the Tate conjecture and all the standard conjectures. The results are
 organised into a theory, Alien Hodge Motives in three layers, in which the missing archimedean place of
-characteristic \(p\) is the unit circle of the Satake parameters. Within it the Hodge-type conjecture for a general
+characteristic $p$ is the unit circle of the Satake parameters. Within it the Hodge-type conjecture for a general
 fourfold reduces to the existence of algebraic correspondences to uniformised motives, a statement weaker than the Tate
 conjecture. The paper does not prove the standard conjectures for general fourfolds.
 
@@ -44,7 +44,7 @@ conjecture. The paper does not prove the standard conjectures for general fourfo
 | Result | Statement |
 |---|---|
 | Theorem A | For quaternionic and unitary Shimura parts, the basic-locus intersection form is the Gram form of a periodic spin chain / Lagrange vectors; positivity ⇔ temperedness. |
-| Theorem B | The fourfold over \(\mathbb{Q}(\zeta_{16})^{+}\) satisfies the Tate conjecture and all standard conjectures at \(3\) and \(5\). |
+| Theorem B | The fourfold over $\mathbb{Q}(\zeta_{16})^{+}$ satisfies the Tate conjecture and all standard conjectures at $3$ and $5$. |
 | Theory | Alien Hodge Motives in three layers; the archimedean place is the unit circle of the Satake parameters. |
 | Reduction | The Hodge-type conjecture for a general fourfold reduces to correspondences to uniformised motives, weaker than Tate. |
 | Formal core | 71 declarations in Lean 4, no axioms beyond `propext`, `Classical.choice`, `Quot.sound`. |
@@ -95,7 +95,7 @@ bash run_verify.sh          # builds, prints the axioms of every declaration, re
 ## Computations and verification
 
 `computations/` contains the scripts and the outputs of every exact computation quoted in the paper: the Brandt
-module of the fourfold over \(\mathbb{Q}(\zeta_{16})^{+}\), the intersection matrices of the basic-locus cycles, the
+module of the fourfold over $\mathbb{Q}(\zeta_{16})^{+}$, the intersection matrices of the basic-locus cycles, the
 reduction tables, and the checks of the numerical claims. The outputs are the frozen ones; the scripts recompute
 them.
 
