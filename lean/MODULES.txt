@@ -1,0 +1,7 @@
+AHM2.RamanujanHodge
+AHM2.Deficit
+AHM2.S5Certificate
+AHM2.SpinCert
+AHM2.Universe
+AHM2.Converse
+AHM2.Involution

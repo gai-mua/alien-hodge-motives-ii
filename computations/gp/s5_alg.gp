@@ -1,0 +1,11 @@
+F = nfinit(y^4 - 4*y^2 + 2);
+P7 = idealprimedec(F,7); P2 = idealprimedec(F,2);
+print("7: ", apply(P->[P.f,P.e], P7));
+q1 = P7[1]; q2 = P2[1];
+A = alginit(F, [2, [[q1,q2],[1,1]], [1,1,1,1]]);
+print("deg ", algdegree(A), " dim/Q ", algdim(A,1), "  ramified: ", algramifiedplaces(A));
+n = algdim(A,1);
+e = vector(n,i, vectorv(n,j, j==i));
+nr = algnorm(A, e[2]); print("reduced norm of e2: ", nr, "   type ", type(nr));
+print("abs norm e2 ", algnorm(A,e[2],1));
+print("one = ", algmul(A,e[1],e[1]) == e[1]);

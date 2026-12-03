@@ -1,0 +1,51 @@
+import AlienHodgeMotivesII
+
+/-! Axioms of every theorem of the companion. -/
+
+#print axioms SC2.RamanujanHodge.gram_posDef
+#print axioms SC2.RamanujanHodge.signGauge_posDef
+#print axioms SC2.RamanujanHodge.gauge_congr
+#print axioms SC2.RamanujanHodge.posDef_of_gauge
+#print axioms SC2.RamanujanHodge.G4_quad
+#print axioms SC2.RamanujanHodge.G4_posDef
+#print axioms SC2.RamanujanHodge.U3_det
+#print axioms SC2.RamanujanHodge.H3_eq_gram
+#print axioms SC2.RamanujanHodge.H3_posDef
+#print axioms SC2.RamanujanHodge.vandermonde_mul_lagU
+#print axioms SC2.RamanujanHodge.lagU_isUnit
+#print axioms SC2.RamanujanHodge.lagrange_gram_posDef
+#print axioms SC2.RamanujanHodge.s5_cusp_posDef
+#print axioms SC2.RamanujanHodge.s5_cusp_posDef_p5
+#print axioms SC2.RamanujanHodge.posDef_of_gram_det
+#print axioms SC2.RamanujanHodge.neg_G2_posDef
+#print axioms SC2.RamanujanHodge.kron_negDef_posDef
+#print axioms SC2.RamanujanHodge.theoremC_sign
+#print axioms SC2.Deficit.permForm_one
+#print axioms SC2.Deficit.permForm_mulVec
+#print axioms SC2.Deficit.permForm_neg_dir
+#print axioms SC2.Deficit.permForm_posDef_iff
+#print axioms SC2.Deficit.deficit_posDef_iff
+#print axioms SC2.S5.T3_symm
+#print axioms SC2.S5.T3_diag
+#print axioms SC2.S5.P_det
+#print axioms SC2.S5.T3_rowsum
+#print axioms SC2.S5.ramanujan_strict
+#print axioms SC2.S5.generic
+#print axioms SC2.S5.T_in_interval
+#print axioms SC2.S5.T_ne_zero
+#print axioms SC2.S5.prim_onedim_pos
+#print axioms SC2.SpinCert.diag4
+#print axioms SC2.SpinCert.spin_gram_g4
+#print axioms SC2.SpinCert.spin_gram_g6
+#print axioms SC2.Universe.U1_block
+#print axioms SC2.Universe.U1_sum
+#print axioms SC2.Universe.U3_nondeg
+#print axioms SC2.Universe.U3_B_realization
+#print axioms SC2.Universe.U5_hyperbolic
+#print axioms SC2.Converse.quad_neg
+#print axioms SC2.Converse.minor_entries
+#print axioms SC2.Converse.gram_not_posSemidef
+#print axioms SC2.Converse.unitary_n2_det
+#print axioms SC2.Involution.trace_mul_transpose
+#print axioms SC2.Involution.trace_mul_transpose_pos
+#print axioms SC2.Involution.eq_zero_of_symm_trace_sq

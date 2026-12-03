@@ -1,0 +1,71 @@
+{"name": "SC2.RamanujanHodge.gram_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.signGauge_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.gauge_congr", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.posDef_of_gauge", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.G4", "module": "AHM2.RamanujanHodge", "kind": "def", "axioms": null}
+{"name": "SC2.RamanujanHodge.G4_quad", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.G4_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.U3", "module": "AHM2.RamanujanHodge", "kind": "def", "axioms": null}
+{"name": "SC2.RamanujanHodge.H3", "module": "AHM2.RamanujanHodge", "kind": "def", "axioms": null}
+{"name": "SC2.RamanujanHodge.U3_det", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.H3_eq_gram", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.H3_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.lagU", "module": "AHM2.RamanujanHodge", "kind": "def", "axioms": null}
+{"name": "SC2.RamanujanHodge.vandermonde_mul_lagU", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.lagU_isUnit", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.lagrange_gram_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.s5_cusp_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.s5_cusp_posDef_p5", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.posDef_of_gram_det", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.G2", "module": "AHM2.RamanujanHodge", "kind": "def", "axioms": null}
+{"name": "SC2.RamanujanHodge.neg_G2_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.kron_negDef_posDef", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.RamanujanHodge.theoremC_sign", "module": "AHM2.RamanujanHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Deficit.permForm", "module": "AHM2.Deficit", "kind": "def", "axioms": null}
+{"name": "SC2.Deficit.permForm_one", "module": "AHM2.Deficit", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Deficit.permForm_mulVec", "module": "AHM2.Deficit", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Deficit.permForm_neg_dir", "module": "AHM2.Deficit", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Deficit.permForm_posDef_iff", "module": "AHM2.Deficit", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Deficit.deficit_posDef_iff", "module": "AHM2.Deficit", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.T3", "module": "AHM2.S5Certificate", "kind": "def", "axioms": null}
+{"name": "SC2.S5.P", "module": "AHM2.S5Certificate", "kind": "def", "axioms": null}
+{"name": "SC2.S5.D", "module": "AHM2.S5Certificate", "kind": "def", "axioms": null}
+{"name": "SC2.S5.T3_symm", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.T3_diag", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.P_det", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.T3_rowsum", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.cusp", "module": "AHM2.S5Certificate", "kind": "def", "axioms": null}
+{"name": "SC2.S5.ramanujan_strict", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["propext"]}
+{"name": "SC2.S5.generic", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["propext"]}
+{"name": "SC2.S5.T_in_interval", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.T_ne_zero", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.S5.prim_onedim_pos", "module": "AHM2.S5Certificate", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.SpinCert.get", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.modg", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.walk", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.loopsAux", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.arcsOf", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.expand", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.coef", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.binom", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.ipow", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.tc", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.checkPair", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.checkG", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.mean4", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.mean6", "module": "AHM2.SpinCert", "kind": "def", "axioms": null}
+{"name": "SC2.SpinCert.diag4", "module": "AHM2.SpinCert", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.SpinCert.spin_gram_g4", "module": "AHM2.SpinCert", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.SpinCert.spin_gram_g6", "module": "AHM2.SpinCert", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Universe.U1_block", "module": "AHM2.Universe", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Universe.U1_sum", "module": "AHM2.Universe", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Universe.U3_nondeg", "module": "AHM2.Universe", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Universe.U3_B_realization", "module": "AHM2.Universe", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Universe.U5_hyperbolic", "module": "AHM2.Universe", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Converse.quad_neg", "module": "AHM2.Converse", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Converse.minor_entries", "module": "AHM2.Converse", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Converse.gram_not_posSemidef", "module": "AHM2.Converse", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Converse.unitary_n2_det", "module": "AHM2.Converse", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Involution.trace_mul_transpose", "module": "AHM2.Involution", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Involution.trace_mul_transpose_pos", "module": "AHM2.Involution", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "SC2.Involution.eq_zero_of_symm_trace_sq", "module": "AHM2.Involution", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
